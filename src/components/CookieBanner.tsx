@@ -32,29 +32,28 @@ export default function CookieBanner() {
     <div
       role="region"
       aria-label="Souhlas s cookies"
-      className="fixed inset-x-3 bottom-3 z-[60] mx-auto max-w-3xl rounded-lg border border-line bg-white p-5 shadow-[0_8px_30px_rgba(28,36,34,0.18)] sm:inset-x-6 sm:p-6"
+      className="fixed inset-x-2 bottom-2 z-[60] mx-auto max-w-3xl rounded-lg border border-line bg-white p-3 shadow-[0_8px_30px_rgba(28,36,34,0.18)] sm:inset-x-6 sm:bottom-3 sm:p-4"
     >
-      <p className="font-semibold">Můžeme měřit návštěvnost?</p>
-      <p className="mt-1.5 text-sm leading-relaxed text-ink-soft">
-        Anonymní statistiky nám ukážou, které stránky lidé čtou a kde se web dá zlepšit. Bez vašeho
-        souhlasu nic neměříme a web funguje stejně.{" "}
+      <p className="text-sm leading-snug text-ink-soft">
+        <span className="font-semibold text-ink">Můžeme měřit návštěvnost?</span> Bez vašeho souhlasu
+        nic neměříme.{" "}
         <a href="/ochrana-osobnich-udaju#cookies" className="underline underline-offset-2 hover:text-ink">
           Více o cookies
         </a>
       </p>
       {/* Both buttons look the same on purpose: refusing must be as easy as agreeing */}
-      <div className="mt-4 grid grid-cols-2 gap-2">
+      <div className="mt-2.5 grid grid-cols-2 gap-2">
         <button
           type="button"
           onClick={() => choose("denied")}
-          className="cursor-pointer rounded-md border border-ink px-4 py-3 font-semibold transition-colors hover:bg-porcelain-deep"
+          className="cursor-pointer rounded-md border border-ink px-3 py-2.5 text-sm font-semibold transition-colors hover:bg-porcelain-deep"
         >
-          Odmítnout
+          Odmítnout vše
         </button>
         <button
           type="button"
           onClick={() => choose("granted")}
-          className="cursor-pointer rounded-md border border-ink px-4 py-3 font-semibold transition-colors hover:bg-porcelain-deep"
+          className="cursor-pointer rounded-md border border-ink px-3 py-2.5 text-sm font-semibold transition-colors hover:bg-porcelain-deep"
         >
           Povolit měření
         </button>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Archivo } from "next/font/google";
+import DemoBar from "@/components/DemoBar";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieBanner from "@/components/CookieBanner";
@@ -41,6 +42,7 @@ export default function RootLayout({
   return (
     <html lang="cs" className={archivo.variable}>
       <body>
+        <DemoBar />
         <Header />
         {children}
         <Footer />

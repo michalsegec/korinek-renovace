@@ -37,7 +37,7 @@ export default function Services() {
         <div className="lg:col-span-4">
           <div className="lg:sticky lg:top-28">
             <h2 className="font-display text-4xl leading-[1.1] font-medium tracking-[-0.015em] sm:text-5xl">
-              Děláme hlavně koupelny. A děláme je pořádně.
+              Většina naší práce jsou koupelny v brněnských bytech.
             </h2>
             <p className="mt-5 max-w-md text-lg leading-relaxed text-ink-soft">
               Za 14 let jsme v Brně předali přes 400 koupelen. Bereme i celé byty a umakartová

@@ -57,11 +57,10 @@ export default function Header() {
           {/* Phone: always visible, because local customers like to call */}
           <a
             href={site.phoneHref}
-            className="flex items-center gap-2 rounded-md bg-tile px-3.5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-tile-dark sm:px-4"
+            className="flex items-center gap-2 rounded-md bg-tile px-3 py-2.5 text-sm font-medium whitespace-nowrap text-white transition-colors hover:bg-tile-dark sm:px-4"
           >
-            <Phone size={16} strokeWidth={2} aria-hidden="true" />
-            <span className="hidden sm:inline">{site.phone}</span>
-            <span className="sm:hidden">Zavolat</span>
+            <Phone size={16} strokeWidth={2} aria-hidden="true" className="max-[400px]:hidden" />
+            <span>{site.phone}</span>
           </a>
 
           {/* Mobile menu button */}

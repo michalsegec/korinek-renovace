@@ -20,7 +20,7 @@ export default function Hero() {
         <p className="mt-6 max-w-[36rem] text-lg leading-relaxed text-ink-soft sm:text-xl">
           Rekonstruujeme koupelny a byty v Brně a okolí. Jeden tým od bourání po poslední
           silikon, pevná cena ve smlouvě a po sobě uklidíme. Umakartové jádro v paneláku
-          zvládneme za čtyři týdny.
+          zvládneme za čtyři až pět týdnů.
         </p>
 
         <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5">

@@ -61,15 +61,16 @@ export default function Hero() {
           "priority" = load this image first, because it's at the top of the page.
         */}
         <Image
-          src="https://images.unsplash.com/photo-1600488999585-e4364713b90a?w=1000&q=75&auto=format"
-          alt="Hotová koupelna se světlým obkladem, dřevěnou skříňkou pod umyvadlem a zrcadlem"
-          width={800}
-          height={1000}
+          // Real camera photo (Canon, 6000 × 4000), an ordinary European bathroom, not a render.
+          // The source is fetched 2400 px wide so phones with sharp screens (3× pixels) still get a crisp image.
+          src="https://images.unsplash.com/photo-1721394745970-aba71c96836d?w=2400&q=80&auto=format"
+          alt="Koupelna s velkými šedými dlaždicemi, sprchovým koutem se skleněnou zástěnou, závěsným záchodem a tmavou skříňkou pod umyvadlem"
+          width={2400}
+          height={1600}
           priority
-          // On phones the photo is the first big thing, so keep the file small:
-          // exact width (screen minus side padding) and a bit more compression.
+          // Exact display width (screen minus side padding), so the phone downloads only what it shows.
           sizes="(min-width: 1024px) 440px, calc(100vw - 32px)"
-          quality={60}
+          quality={75}
           className="aspect-[16/10] w-full rounded-lg bg-porcelain-deep object-cover lg:aspect-[4/5]"
         />
         <figcaption className="mt-3 hidden text-sm text-ink-soft lg:block">

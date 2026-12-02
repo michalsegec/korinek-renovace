@@ -26,8 +26,8 @@ const nextConfig: NextConfig = {
     remotePatterns: [{ protocol: "https", hostname: "images.unsplash.com" }],
     // AVIF files are about 20–30 % smaller than WebP; browsers that can't show AVIF get WebP
     formats: ["image/avif", "image/webp"],
-    // Allow quality 60 (hero) next to the default 75
-    qualities: [60, 75],
+    // Quality 75 for every photo (60 made the hero photo look soft on phones)
+    qualities: [75],
   },
   experimental: {
     // Put the CSS straight into the HTML, so the browser doesn't wait for a separate CSS file
